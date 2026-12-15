@@ -1,0 +1,12 @@
+{
+  "source": "synthetic",
+  "events": [
+    {"us":0,"cpu":0,"pid":1,"tid":1,"kind":"ready"},
+    {"us":10,"cpu":0,"pid":1,"tid":1,"kind":"running"},
+    {"us":20,"cpu":1,"pid":2,"tid":1,"kind":"running"},
+    {"us":30,"cpu":0,"pid":1,"tid":1,"kind":"off"},
+    {"us":35,"cpu":0,"pid":0,"tid":0,"kind":"idle"},
+    {"us":50,"cpu":1,"pid":2,"tid":1,"kind":"off"},
+    {"us":55,"cpu":0,"pid":3,"tid":1,"kind":"running"}
+  ]
+}
